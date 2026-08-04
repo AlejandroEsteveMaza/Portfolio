@@ -1,11 +1,49 @@
 import type { Lang } from './config';
 
-const PROJECT_LINKS = Object.freeze({
-  gymtimerpro: Object.freeze({
-    previewUrl: 'https://apps.apple.com/es/app/gym-timer-pro/id6757653183',
-    previewKind: 'appStore' as const,
-    repoUrl: 'https://github.com/AlejandroEsteveMaza/GymTimerPro',
-  }),
+type ProjectTechIcon = 'apple' | 'android';
+type ProjectActionIcon = 'github' | 'apple' | 'playStore';
+type ProjectActionLabel =
+  | 'projects.iosCodeLabel'
+  | 'projects.appStoreLabel'
+  | 'projects.androidCodeLabel'
+  | 'projects.googlePlayLabel';
+
+interface ProjectTechnology {
+  label: string;
+  icon?: ProjectTechIcon;
+}
+
+interface ProjectAction {
+  href: string;
+  labelKey: ProjectActionLabel;
+  icon: ProjectActionIcon;
+  featured?: boolean;
+}
+
+const PROJECT_ACTIONS = Object.freeze({
+  gymtimerpro: Object.freeze([
+    {
+      href: 'https://github.com/AlejandroEsteveMaza/GymTimerPro',
+      labelKey: 'projects.iosCodeLabel',
+      icon: 'github',
+    },
+    {
+      href: 'https://apps.apple.com/es/app/gym-timer-pro/id6757653183',
+      labelKey: 'projects.appStoreLabel',
+      icon: 'apple',
+      featured: true,
+    },
+    {
+      href: 'https://github.com/AlejandroEsteveMaza/GymTimerPro-Android',
+      labelKey: 'projects.androidCodeLabel',
+      icon: 'github',
+    },
+    {
+      href: 'https://play.google.com/store/apps/details?id=com.alejandroestevemaza.gymtimerpro',
+      labelKey: 'projects.googlePlayLabel',
+      icon: 'playStore',
+    },
+  ] satisfies readonly ProjectAction[]),
 });
 
 interface ResumePosition {
@@ -24,12 +62,10 @@ interface ResumeItem {
 interface ProjectItem {
   title: string;
   description: string;
-  tech: string[];
+  tech: readonly ProjectTechnology[];
   image: string;
   imageAlt: string;
-  previewUrl?: string;
-  previewKind?: string;
-  repoUrl?: string;
+  actions?: readonly ProjectAction[];
 }
 
 interface SiteData {
@@ -48,11 +84,14 @@ const siteData: Record<Lang, SiteData> = {
         {
           title: 'GymTimerPro',
           description:
-            'Identifique una necesidad real, defini el flujo de producto, desarrolle la app en Swift y la publique en la App Store. Temporizadores de entrenamiento con bloques de trabajo y descanso configurables — de la idea al lanzamiento en produccion.',
-          tech: ['Swift'],
+            'Identifique una necesidad real, defini el flujo de producto, desarrolle las apps nativas en Swift y Kotlin y las publique en App Store y Google Play. Temporizadores de entrenamiento con bloques de trabajo y descanso configurables — de la idea al lanzamiento en produccion.',
+          tech: [
+            { label: 'Swift', icon: 'apple' },
+            { label: 'Kotlin', icon: 'android' },
+          ],
           image: '/images/Projects/GymTimerPro.png',
           imageAlt: 'Preview de GymTimerPro',
-          ...PROJECT_LINKS.gymtimerpro,
+          actions: PROJECT_ACTIONS.gymtimerpro,
         },
       ],
     },
@@ -101,11 +140,14 @@ const siteData: Record<Lang, SiteData> = {
         {
           title: 'GymTimerPro',
           description:
-            'Identified a real need, defined the product flow, built the app in Swift and shipped it to the App Store. Workout timers with configurable work and rest blocks — from idea to production launch.',
-          tech: ['Swift'],
+            'Identified a real need, defined the product flow, built the native apps in Swift and Kotlin, and shipped them to the App Store and Google Play. Workout timers with configurable work and rest blocks — from idea to production launch.',
+          tech: [
+            { label: 'Swift', icon: 'apple' },
+            { label: 'Kotlin', icon: 'android' },
+          ],
           image: '/images/Projects/GymTimerPro.png',
           imageAlt: 'GymTimerPro preview',
-          ...PROJECT_LINKS.gymtimerpro,
+          actions: PROJECT_ACTIONS.gymtimerpro,
         },
       ],
     },
