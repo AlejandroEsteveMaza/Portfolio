@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
+  <title id="title">TuNorte</title>
+  <desc id="description">TuNorte T mark and wordmark on a charcoal presentation card.</desc>
+  <rect width="960" height="600" fill="#ded7d0"/>
+  <rect x="48" y="48" width="864" height="504" rx="40" fill="#1c1c1c"/>
+  <rect x="48" y="48" width="864" height="12" rx="6" fill="#c85a3a"/>
+  <svg x="120" y="216" width="168" height="168" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TuNorte"><rect width="64" height="64" rx="12" fill="#1c1c1c"/><text x="11" y="46" fill="#f5f0eb" font-family="Georgia,serif" font-size="42" font-weight="700">T</text><circle cx="52" cy="45" r="4" fill="#c85a3a"/></svg>
+  <text x="336" y="340" fill="#f5f0eb" font-family="Georgia,serif" font-size="88" font-weight="700">TuNorte<tspan fill="#c85a3a">.</tspan></text>
+</svg>

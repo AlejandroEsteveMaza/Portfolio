@@ -28,6 +28,8 @@ export const ui = {
     'projects.appStoreLabel': 'App Store',
     'projects.androidCodeLabel': 'Codigo Android',
     'projects.googlePlayLabel': 'Google Play',
+    'projects.sourceCodeLabel': 'Código fuente',
+    'projects.liveWebsiteLabel': 'Sitio web',
 
     'resume.title': 'Experiencia laboral',
 
@@ -73,6 +75,8 @@ export const ui = {
     'projects.appStoreLabel': 'App Store',
     'projects.androidCodeLabel': 'Android code',
     'projects.googlePlayLabel': 'Google Play',
+    'projects.sourceCodeLabel': 'Source code',
+    'projects.liveWebsiteLabel': 'Live website',
 
     'resume.title': 'Work experience',
 

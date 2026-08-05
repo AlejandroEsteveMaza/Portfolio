@@ -1,12 +1,14 @@
 import type { Lang } from './config';
 
 type ProjectTechIcon = 'apple' | 'android';
-type ProjectActionIcon = 'github' | 'apple' | 'playStore';
+type ProjectActionIcon = 'github' | 'apple' | 'playStore' | 'externalLink';
 type ProjectActionLabel =
   | 'projects.iosCodeLabel'
   | 'projects.appStoreLabel'
   | 'projects.androidCodeLabel'
-  | 'projects.googlePlayLabel';
+  | 'projects.googlePlayLabel'
+  | 'projects.sourceCodeLabel'
+  | 'projects.liveWebsiteLabel';
 
 interface ProjectTechnology {
   label: string;
@@ -42,6 +44,19 @@ const PROJECT_ACTIONS = Object.freeze({
       href: 'https://play.google.com/store/apps/details?id=com.alejandroestevemaza.gymtimerpro',
       labelKey: 'projects.googlePlayLabel',
       icon: 'playStore',
+    },
+  ] satisfies readonly ProjectAction[]),
+  tunorte: Object.freeze([
+    {
+      href: 'https://github.com/AlejandroEsteveMaza/grow-landing-page',
+      labelKey: 'projects.sourceCodeLabel',
+      icon: 'github',
+    },
+    {
+      href: 'https://tunorteweb.com/',
+      labelKey: 'projects.liveWebsiteLabel',
+      icon: 'externalLink',
+      featured: true,
     },
   ] satisfies readonly ProjectAction[]),
 });
@@ -92,6 +107,20 @@ const siteData: Record<Lang, SiteData> = {
           image: '/images/Projects/GymTimerPro.png',
           imageAlt: 'Preview de GymTimerPro',
           actions: PROJECT_ACTIONS.gymtimerpro,
+        },
+        {
+          title: 'TuNorte',
+          description:
+            'Diseñé y desarrollé un sitio web estático para profesionales, orientado a comunicar confianza, mejorar la visibilidad en Google y convertir visitas en contactos. Construí la experiencia con Astro y TypeScript, integré contenido gestionable mediante Sanity y preparé el despliegue en Cloudflare Pages.',
+          tech: [
+            { label: 'Astro' },
+            { label: 'TypeScript' },
+            { label: 'Tailwind CSS' },
+            { label: 'Sanity' },
+          ],
+          image: '/images/Projects/TuNorte.svg',
+          imageAlt: 'Marca TuNorte sobre un fondo de presentación',
+          actions: PROJECT_ACTIONS.tunorte,
         },
       ],
     },
@@ -148,6 +177,20 @@ const siteData: Record<Lang, SiteData> = {
           image: '/images/Projects/GymTimerPro.png',
           imageAlt: 'GymTimerPro preview',
           actions: PROJECT_ACTIONS.gymtimerpro,
+        },
+        {
+          title: 'TuNorte',
+          description:
+            'Designed and built a static website for professionals, focused on communicating trust, improving Google visibility, and turning visits into enquiries. Built the experience with Astro and TypeScript, integrated manageable content through Sanity, and prepared deployment on Cloudflare Pages.',
+          tech: [
+            { label: 'Astro' },
+            { label: 'TypeScript' },
+            { label: 'Tailwind CSS' },
+            { label: 'Sanity' },
+          ],
+          image: '/images/Projects/TuNorte.svg',
+          imageAlt: 'TuNorte brand on a presentation background',
+          actions: PROJECT_ACTIONS.tunorte,
         },
       ],
     },
