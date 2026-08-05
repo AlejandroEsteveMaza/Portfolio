@@ -130,6 +130,8 @@
 .tech-pill i {
   font-size: 1rem;
   line-height: 1;
+  width: 1rem;
+  text-align: center;
 }
 
 .project-links {
@@ -160,6 +162,12 @@
   background-color: color-mix(in srgb, var(--surface) 72%, white 28%);
   border-color: color-mix(in srgb, var(--blue) 35%, var(--border) 65%);
   transform: translateY(-1px);
+}
+
+.project-visual:focus-visible,
+.project-link:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--blue) 72%, white 28%);
+  outline-offset: 3px;
 }
 
 html.light .project-link {

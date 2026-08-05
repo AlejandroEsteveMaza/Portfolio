@@ -24,9 +24,12 @@ export const ui = {
 
     'projects.title': 'Proyectos',
     'projects.techLabel': 'Stack utilizado',
-    'projects.previewLabel': 'Vista previa',
-    'projects.appStoreLabel': 'Descargar en App Store',
-    'projects.repoLabel': 'Codigo',
+    'projects.iosCodeLabel': 'Codigo iOS',
+    'projects.appStoreLabel': 'App Store',
+    'projects.androidCodeLabel': 'Codigo Android',
+    'projects.googlePlayLabel': 'Google Play',
+    'projects.sourceCodeLabel': 'Código fuente',
+    'projects.liveWebsiteLabel': 'Sitio web',
 
     'resume.title': 'Experiencia laboral',
 
@@ -68,9 +71,12 @@ export const ui = {
 
     'projects.title': 'Projects',
     'projects.techLabel': 'Tech used',
-    'projects.previewLabel': 'Preview',
-    'projects.appStoreLabel': 'Download on the App Store',
-    'projects.repoLabel': 'Code',
+    'projects.iosCodeLabel': 'iOS code',
+    'projects.appStoreLabel': 'App Store',
+    'projects.androidCodeLabel': 'Android code',
+    'projects.googlePlayLabel': 'Google Play',
+    'projects.sourceCodeLabel': 'Source code',
+    'projects.liveWebsiteLabel': 'Live website',
 
     'resume.title': 'Work experience',
 
