@@ -23,7 +23,7 @@ interface ProjectAction {
 }
 
 const PROJECT_ACTIONS = Object.freeze({
-  gymtimerpro: Object.freeze([
+  repbuzz: Object.freeze([
     {
       href: 'https://github.com/AlejandroEsteveMaza/GymTimerPro',
       labelKey: 'projects.iosCodeLabel',
@@ -33,7 +33,6 @@ const PROJECT_ACTIONS = Object.freeze({
       href: 'https://apps.apple.com/es/app/gym-timer-pro/id6757653183',
       labelKey: 'projects.appStoreLabel',
       icon: 'apple',
-      featured: true,
     },
     {
       href: 'https://github.com/AlejandroEsteveMaza/GymTimerPro-Android',
@@ -44,6 +43,12 @@ const PROJECT_ACTIONS = Object.freeze({
       href: 'https://play.google.com/store/apps/details?id=com.alejandroestevemaza.gymtimerpro',
       labelKey: 'projects.googlePlayLabel',
       icon: 'playStore',
+    },
+    {
+      href: 'https://repbuzz.alejandro-esteve.com',
+      labelKey: 'projects.liveWebsiteLabel',
+      icon: 'externalLink',
+      featured: true,
     },
   ] satisfies readonly ProjectAction[]),
   tunorte: Object.freeze([
@@ -97,7 +102,7 @@ const siteData: Record<Lang, SiteData> = {
     projects: {
       items: [
         {
-          title: 'GymTimerPro',
+          title: 'RepBuzz',
           description:
             'Identifique una necesidad real, defini el flujo de producto, desarrolle las apps nativas en Swift y Kotlin y las publique en App Store y Google Play. Temporizadores de entrenamiento con bloques de trabajo y descanso configurables — de la idea al lanzamiento en produccion.',
           tech: [
@@ -105,8 +110,8 @@ const siteData: Record<Lang, SiteData> = {
             { label: 'Kotlin', icon: 'android' },
           ],
           image: '/images/Projects/GymTimerPro.png',
-          imageAlt: 'Preview de GymTimerPro',
-          actions: PROJECT_ACTIONS.gymtimerpro,
+          imageAlt: 'Vista previa de RepBuzz',
+          actions: PROJECT_ACTIONS.repbuzz,
         },
         {
           title: 'TuNorte',
@@ -167,7 +172,7 @@ const siteData: Record<Lang, SiteData> = {
     projects: {
       items: [
         {
-          title: 'GymTimerPro',
+          title: 'RepBuzz',
           description:
             'Identified a real need, defined the product flow, built the native apps in Swift and Kotlin, and shipped them to the App Store and Google Play. Workout timers with configurable work and rest blocks — from idea to production launch.',
           tech: [
@@ -175,8 +180,8 @@ const siteData: Record<Lang, SiteData> = {
             { label: 'Kotlin', icon: 'android' },
           ],
           image: '/images/Projects/GymTimerPro.png',
-          imageAlt: 'GymTimerPro preview',
-          actions: PROJECT_ACTIONS.gymtimerpro,
+          imageAlt: 'RepBuzz preview',
+          actions: PROJECT_ACTIONS.repbuzz,
         },
         {
           title: 'TuNorte',
