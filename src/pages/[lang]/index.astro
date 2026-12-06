@@ -26,64 +26,15 @@ const url = `${baseUrl}/${lang}/`;
 const image = `${baseUrl}/images/yo.jpg`;
 const locale = locales[lang];
 const alternateLocale = locales[defaultLang];
-const alternateUrl = `${baseUrl}/`;
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": `${baseUrl}/#person`,
-      name: "Alejandro Esteve Maza",
-      jobTitle: t("meta.jobTitle"),
-      url: baseUrl,
-      image,
-      sameAs: [
-        "https://www.linkedin.com/in/alejandro-esteve-maza/",
-        "https://github.com/AlejandroEsteveMaza",
-      ],
-      knowsAbout: ["React", "Java", "Spring", "AWS", "PostgreSQL", "MySQL"],
-    },
-    {
-      "@type": "WebSite",
-      "@id": `${baseUrl}/#website`,
-      url: baseUrl,
-      name: t("meta.title"),
-      description: t("meta.description"),
-      inLanguage: ["es", "en"],
-      publisher: { "@id": `${baseUrl}/#person` },
-    },
-    {
-      "@type": "WebPage",
-      "@id": `${url}#webpage`,
-      url,
-      name: t("meta.title"),
-      description: t("meta.description"),
-      inLanguage: lang,
-      isPartOf: { "@id": `${baseUrl}/#website` },
-      about: { "@id": `${baseUrl}/#person` },
-    },
-    ...data.projects.items.map((project, index) => ({
-      "@type": "CreativeWork",
-      "@id": `${url}#project-${index + 1}`,
-      name: project.title,
-      description: project.description,
-      url: `${url}#projects`,
-      inLanguage: lang,
-      creator: { "@id": `${baseUrl}/#person` },
-    })),
-  ],
-};
 ---
 <BaseLayout
   title={t("meta.title")}
   description={t("meta.description")}
   url={url}
   image={image}
-  jsonLd={jsonLd}
   locale={locale}
   alternateLocale={alternateLocale}
-  alternateUrl={alternateUrl}
 >
   <Header />
   <main>
