@@ -23,6 +23,8 @@ Baseline verified 2026-12-06. The public site is served by Netlify; the reposito
 
 ## Working keyword map
 
+URL Inspection on 2026-12-06 reported `/en/` indexed and `/` excluded as “Page with redirect” (last crawl 2026-12-03, smartphone crawler). Production `/` responds HTTP 200 and declares itself canonical, but its HTML still contains the client-side language redirect. The feature branch removes that behavior. After deployment, test the live Spanish URL before requesting reindexing; verify the result independently.
+
 These are candidates, not reported search volume or ranking metrics.
 
 | Term | Language | Intent | Relevance / evidence | Page | Priority and action |
