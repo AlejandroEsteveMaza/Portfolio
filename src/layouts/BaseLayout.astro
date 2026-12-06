@@ -8,7 +8,6 @@ const {
   description,
   url,
   image,
-  jsonLd,
   locale,
   alternateLocale,
 } = Astro.props;
@@ -18,6 +17,44 @@ const lang = getLangFromUrl(Astro.url);
 const langPaths = Object.fromEntries(
   Object.keys(languages).map((l) => [l, useTranslatedPath(l as keyof typeof languages)('/')])
 );
+const home = new URL(langPaths[defaultLang], url).href;
+const personId = `${home}#person`;
+const siteId = `${home}#website`;
+const name = "Alejandro Esteve Maza";
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": personId,
+      name,
+      url: home,
+      image,
+      sameAs: [
+        "https://www.linkedin.com/in/alejandro-esteve-maza/",
+        "https://github.com/AlejandroEsteveMaza",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": siteId,
+      name,
+      url: home,
+      inLanguage: Object.keys(languages),
+      publisher: { "@id": personId },
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${url}#webpage`,
+      url,
+      name: title,
+      description,
+      inLanguage: lang,
+      isPartOf: { "@id": siteId },
+      mainEntity: { "@id": personId },
+    },
+  ],
+};
 ---
 <!doctype html>
 <html lang={lang} class="light">

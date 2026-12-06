@@ -12,10 +12,11 @@ Branch: `feat/portfolio-seo` · Delivery: ask-on-risk · Verification: npm build
 
 ## Tasks
 - T1 | S1–S3 | inline | verified | RED: invalid `es` alternate; GREEN: build and both localized HTML probes; local Lighthouse accessibility 100 on both routes
-- T2 | S4,S7 | inline | pending | structured data, sitemap and indexation; check provider state first
+- T2 | S4,S7 | inline | partial | local structured data; provider sitemap and indexing status pending
 - T3 | S5,S7 | inline | pending | tool inventory, privacy, measurement and verification
 - T4 | S3,S6,S7 | inline | pending | performance, brand research, documentation and follow-up
 
 ## Log
 - L1: Original request in session: “Implementación integral de SEO, analítica y posicionamiento de mi portfolio profesional”, sections 1–27.
 - Baseline: production ES/EN 200; HTTP and www 301; nonexistent route 404; static and generated sitemaps cover both routes. Desktop browser Lighthouse SEO 100, accessibility 98, best practices 100. No field data confirmed. Both public RepBuzz URLs returned 200 without project access.
+- T1 commit `d45ceec`; native assessment medium / under budget, review not due. T2 preserves the advertised sitemap until account submission history is known.
