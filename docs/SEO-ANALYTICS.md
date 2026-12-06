@@ -1,6 +1,6 @@
 # Portfolio search and measurement
 
-Baseline verified 2026-12-06. The public site is served by Netlify; the repository uses npm and Astro 5.16.6 with a static build. `master` is the documented production branch; the Netlify deploy record has not yet been checked.
+Baseline verified 2026-12-06. The public site is served by Netlify; the repository uses npm and Astro 5.16.6 with a static build. Netlify reports `master@cbd4221` as Published.
 
 ## What is live and what is local
 
@@ -16,10 +16,10 @@ Baseline verified 2026-12-06. The public site is served by Netlify; the reposito
 
 ## Provider access and privacy
 
-- [Search Console](https://search.google.com/search-console): one Google verification TXT record was observed; ownership, submitted sitemap and index status are unverified. Use `https://alejandro-esteve.com/` as the portfolio scope. A sitemap submission does not prove indexation.
-- [Bing Webmaster Tools](https://www.bing.com/webmasters/): check current properties before importing only the portfolio scope.
-- [Google Analytics](https://analytics.google.com/) and [Tag Manager](https://tagmanager.google.com/): account state is unverified. No tracker or new container is installed. Keep collection off until the owner approves the privacy notice and consent design. Test no tracking before acceptance or after withdrawal; do not capture personal data or raw outbound URLs. Avoid duplicate automatic events and cross-site identity.
-- [Netlify](https://app.netlify.com/projects/alejandro-esteve/overview): confirm the current deploy commit, Published status, plan and consumption before authorizing a production change; verify them again after deployment.
+- [Search Console](https://search.google.com/search-console): sign-in required. One Google verification TXT record was observed; ownership, submitted sitemap and index status are unverified. Use `https://alejandro-esteve.com/` as the portfolio scope. A sitemap submission does not prove indexation.
+- [Bing Webmaster Tools](https://www.bing.com/webmasters/): sign-in required. Check current properties before importing only the portfolio scope.
+- [Google Analytics](https://analytics.google.com/) and [Tag Manager](https://tagmanager.google.com/): sign-in required; account state is unverified. No tracker or new container is installed. Keep collection off until the owner approves the privacy notice and consent design. Test no tracking before acceptance or after withdrawal; do not capture personal data or raw outbound URLs. Avoid duplicate automatic events and cross-site identity.
+- [Netlify](https://app.netlify.com/projects/alejandro-esteve/overview): confirmed repository root, `npm run build`, `dist`, and Node.js 20.x. Netlify flags Node.js 20 as end-of-life; evaluate a supported version independently before changing the deploy environment. The team dashboard showed Free Legacy, 0 KB of 100 GB transfer and 0 of 300 build minutes at inspection, and offered to add a payment method. No settings were changed; verify plan and usage again after deployment.
 
 ## Working keyword map
 
