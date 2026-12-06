@@ -26,7 +26,6 @@ const url = `${baseUrl}/${lang}/`;
 const image = `${baseUrl}/images/yo.jpg`;
 const locale = locales[lang];
 const alternateLocale = locales[defaultLang];
-const alternateUrl = `${baseUrl}/`;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -83,7 +82,6 @@ const jsonLd = {
   jsonLd={jsonLd}
   locale={locale}
   alternateLocale={alternateLocale}
-  alternateUrl={alternateUrl}
 >
   <Header />
   <main>

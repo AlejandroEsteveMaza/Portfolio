@@ -35,9 +35,8 @@ const data = getSiteData(lang);
           <a
             class="intro-links intro-links-mail"
             href="mailto:alex.esteve98@gmail.com"
-            aria-label={t('contact.emailLabel')}
           >
-            <i class="bx bx-sm bxs-envelope"></i>
+            <i class="bx bx-sm bxs-envelope" aria-hidden="true"></i>
             <span>{t('intro.contactAction')}</span>
           </a>
         </li>
@@ -68,7 +67,7 @@ const data = getSiteData(lang);
   </div>
   <div class="intro-skills">
     <div>
-      <h3>{t('intro.skillsTitle')}</h3>
+      <h2>{t('intro.skillsTitle')}</h2>
     </div>
     <SkillsMarquee />
   </div>

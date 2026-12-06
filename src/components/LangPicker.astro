@@ -8,12 +8,13 @@ const route = getRouteFromUrl(Astro.url);
 const otherLang = (Object.keys(languages) as Lang[]).find(l => l !== lang)!;
 const otherPath = useTranslatedPath(otherLang)(route ? `/${route}` : '/');
 const otherLabel = languages[otherLang];
+const switchLabel = lang === 'es' ? 'Cambiar a' : 'Switch to';
 ---
 <a
   href={otherPath}
   class="nav-icon-btn lang-toggle"
-  aria-label={`Switch to ${otherLabel}`}
-  data-lang={otherLang}
+  aria-label={`${otherLang.toUpperCase()}: ${switchLabel} ${otherLabel}`}
+  hreflang={otherLang}
 >
   <svg class="lang-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
     <circle cx="12" cy="12" r="10"></circle>
@@ -22,15 +23,6 @@ const otherLabel = languages[otherLang];
   </svg>
   <span class="lang-code">{otherLang.toUpperCase()}</span>
 </a>
-
-<script>
-  document.querySelectorAll<HTMLAnchorElement>('.lang-toggle[data-lang]').forEach((link) => {
-    link.addEventListener('click', () => {
-      const code = link.dataset.lang;
-      if (code) localStorage.setItem('preferred-language', code);
-    });
-  });
-</script>
 
 <style>
   .lang-toggle {

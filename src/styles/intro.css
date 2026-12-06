@@ -191,7 +191,7 @@
   z-index: 1;
 }
 
-.intro-skills h3 {
+.intro-skills h2 {
   font-size: 1.3rem;
   margin: 0;
   margin-bottom: 2rem;
@@ -328,7 +328,7 @@
   .intro-ul li {
     margin: 0;
   }
-  .intro-skills h3 {
+  .intro-skills h2 {
     margin-bottom: 1rem;
   }
 }
@@ -362,7 +362,7 @@
 }
 
 @media only screen and (max-width: 500px) {
-  .intro-skills h3 {
+  .intro-skills h2 {
     font-size: 1rem;
   }
   .skill-a,
